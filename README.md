@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://media1.tenor.com/m/nVLQ4LvXG8kAAAAd/cowboy-bebop-cowboy-bebop-spike.gif" width="148" alt="Spike Spiegel fumando, em close, de Cowboy Bebop">
+  <img src="https://media1.tenor.com/m/F4sZlonz5eMAAAAd/spike-spiegel-cowboy-bebop.gif" width="104" alt="Spike Spiegel em uma pequena animação fumando, de Cowboy Bebop">
 </p>
 <p align="center">
-  <img src="assets/cartao-apresentacao.svg" width="100%" alt="Cartão de apresentação de Hohnny Barreto, com estética de papel envelhecido e detalhes em vinho">
+  <img src="assets/cartao-apresentacao.svg" width="100%" alt="Cartão de apresentação de Hohnny Barreto em estética noir espacial inspirada em Cowboy Bebop">
 </p>
 
 ---
@@ -25,4 +25,4 @@ Sou professor de História e desenvolvo projetos digitais que aproximam conhecim
 
 História e ensino · Museus e patrimônio · Desenvolvimento web · Jogos e experiências interativas · Inteligência artificial aplicada à educação.
 
-<p align="center"><sub>“See you, space cowboy.” — uma homenagem a <em>Cowboy Bebop</em>.</sub></p>
+<p align="center"><sub>“See you, space cowboy.”</sub></p>

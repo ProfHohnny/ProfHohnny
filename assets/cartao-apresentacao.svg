@@ -1,32 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-<title id="title">Hohnny Barreto — Space Cowboy profile card</title>
-<desc id="desc">Cartão de apresentação inspirado na identidade visual noir espacial e jazz de Cowboy Bebop.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
+<title id="t">Hohnny Barreto — Cowboy Bebop inspired profile card</title>
+<desc id="d">Cartão escuro de ficção científica com estética de anime noir, letreiros gráficos, cores azul petróleo, amarelo e vermelho.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07101b"/><stop offset=".58" stop-color="#102638"/><stop offset="1" stop-color="#07111c"/></linearGradient>
- <linearGradient id="stripe" x1="0" x2="1"><stop stop-color="#e9bd55"/><stop offset="1" stop-color="#e56b51"/></linearGradient>
- <pattern id="stars" width="97" height="83" patternUnits="userSpaceOnUse"><circle cx="8" cy="13" r="1.1" fill="#d8e3df" opacity=".65"/><circle cx="62" cy="44" r=".8" fill="#d8e3df" opacity=".45"/><path d="M34 70h5m-2.5-2.5v5" stroke="#d8e3df" stroke-width=".7" opacity=".45"/></pattern>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#070b12"/><stop offset=".52" stop-color="#10202a"/><stop offset="1" stop-color="#080e16"/></linearGradient>
+ <linearGradient id="sun" x2="1"><stop stop-color="#f5c34d"/><stop offset="1" stop-color="#f07845"/></linearGradient>
+ <pattern id="lines" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 7.5H8" stroke="#d6e0df" stroke-opacity=".055"/></pattern>
+ <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#dce6e3" opacity=".22"/></pattern>
 </defs>
-<rect width="1200" height="340" rx="12" fill="url(#bg)"/>
-<rect width="1200" height="340" rx="12" fill="url(#stars)"/>
-<path d="M0 282L170 245 305 266 470 220 620 260 790 216 940 252 1200 205V340H0Z" fill="#050b13" opacity=".82"/>
-<g fill="#122333"><path d="M0 270h72v70H0zm86-39h40v109H86zm59 22h92v86h-92zm720-2h57v91h-57zm75-34h44v125h-44zm61 20h88v105h-88z"/></g>
-<g fill="#e9bd55" opacity=".72"><rect x="99" y="251" width="5" height="10"/><rect x="174" y="274" width="6" height="9"/><rect x="930" y="257" width="5" height="9"/><rect x="1005" y="235" width="5" height="9"/><rect x="1082" y="253" width="6" height="10"/></g>
-<path d="M0 30H1200" stroke="#19b7ae" stroke-width="3"/>
-<path d="M0 32H370" stroke="#e9bd55" stroke-width="3"/>
-<text x="62" y="78" fill="#19b7ae" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="5">PERSONNEL FILE  /  SPACE COWBOY</text>
-<text x="58" y="163" fill="#f3ead7" font-family="Arial,sans-serif" font-size="68" font-weight="800" letter-spacing="-2">HOHNNY BARRETO</text>
-<path d="M64 186h565" stroke="url(#stripe)" stroke-width="5"/>
-<text x="64" y="228" fill="#e9bd55" font-family="Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="2">PROFESSOR DE HISTÓRIA</text>
-<text x="64" y="265" fill="#d4e0df" font-family="Arial,sans-serif" font-size="21">Projetos digitais · Educação · História pública</text>
-<text x="64" y="309" fill="#19b7ae" font-family="monospace" font-size="14" letter-spacing="3">JAZZ IN THE BACKGROUND. IDEAS IN MOTION.</text>
-<g transform="translate(865 70)">
- <path d="M0 85l95-39 136 11-67 22-71 12-68 18z" fill="#e9bd55"/>
- <path d="M84 83l52-50 62 21-28 24z" fill="#19b7ae"/>
- <path d="M98 98l-22 43 75-28 23-22z" fill="#e56b51"/>
- <path d="M4 86l-53-8 31 22 27-2z" fill="#d4e0df"/>
- <path d="M119 81l42-9" stroke="#07101b" stroke-width="5"/>
- <circle cx="128" cy="83" r="5" fill="#07101b"/>
+<rect width="1200" height="360" rx="8" fill="url(#bg)"/>
+<rect width="1200" height="360" rx="8" fill="url(#lines)"/>
+<path d="M0 0H1200V13H0Z" fill="#f2bf45"/>
+<path d="M0 13H315V18H0Z" fill="#e44e43"/>
+<path d="M0 290L270 250 420 276 610 226 760 263 930 216 1200 255V360H0Z" fill="#05090f"/>
+<g fill="#172c37"><path d="M30 260h50v100H30zm62-43h35v143H92zm55 64h76v79h-76zm760-42h50v121h-50zm65-35h33v156h-33zm51 54h92v102h-92z"/></g>
+<g fill="#e9bd4b" opacity=".8"><rect x="103" y="235" width="5" height="9"/><rect x="166" y="296" width="6" height="9"/><rect x="928" y="239" width="5" height="10"/><rect x="1003" y="218" width="5" height="10"/><rect x="1090" y="263" width="6" height="9"/></g>
+<rect x="44" y="43" width="7" height="255" fill="#e44e43"/>
+<text x="76" y="70" fill="#1cc8bd" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="5">BEBOP // PERSONAL DATA FILE</text>
+<text x="72" y="155" fill="#f4f0df" font-family="Arial,sans-serif" font-size="76" font-weight="900" letter-spacing="-3">HOHNNY</text>
+<text x="72" y="226" fill="#f4f0df" font-family="Arial,sans-serif" font-size="76" font-weight="900" letter-spacing="-3">BARRETO</text>
+<path d="M76 247H570" stroke="url(#sun)" stroke-width="6"/>
+<text x="77" y="283" fill="#f4c34e" font-family="Arial,sans-serif" font-size="23" font-weight="700" letter-spacing="2">PROFESSOR DE HISTÓRIA</text>
+<text x="77" y="318" fill="#c4d2d0" font-family="Arial,sans-serif" font-size="20">Educação  /  Projetos digitais  /  História pública</text>
+<g transform="translate(790 65)">
+ <path d="M20 100L140 54 275 76 213 100 115 119 40 125Z" fill="#e8bd4d"/>
+ <path d="M112 91L165 23 214 65 193 100Z" fill="#16bdb4"/>
+ <path d="M62 112L30 164 111 132 137 108Z" fill="#e34f43"/>
+ <path d="M147 94L245 79" stroke="#081018" stroke-width="8"/>
+ <path d="M15 99L-40 85 0 117Z" fill="#e4e8dd"/>
+ <path d="M260 74l42-9-30 19z" fill="#f5f0df"/>
+ <circle cx="159" cy="96" r="7" fill="#081018"/>
 </g>
-<g transform="translate(1090 60)" fill="none" stroke="#19b7ae" opacity=".75"><circle r="54" stroke-width="1.4"/><circle r="43" stroke-width=".7"/><path d="M-65 0h130M0-65v130" stroke-width=".8"/><path d="M-8-8l16 16m0-16L-8 8" stroke="#e9bd55" stroke-width="2"/></g>
-<text x="1120" y="310" fill="#e9bd55" font-family="monospace" font-size="13" text-anchor="end" letter-spacing="2">BEBOP / 01</text>
+<g transform="translate(1050 62)">
+ <circle cx="0" cy="0" r="63" fill="none" stroke="#1cc8bd" stroke-width="2" opacity=".65"/>
+ <path d="M-78 0H78M0-78V78" stroke="#1cc8bd" stroke-width="1" opacity=".35"/>
+ <text x="0" y="-4" fill="#f4c34e" font-family="Arial,sans-serif" font-size="17" font-weight="bold" text-anchor="middle">BEBOP</text>
+ <text x="0" y="19" fill="#f4f0df" font-family="monospace" font-size="12" text-anchor="middle">CREW</text>
+</g>
+<text x="1136" y="327" fill="#e34f43" font-family="monospace" font-size="14" text-anchor="end" letter-spacing="3">SEE YOU, SPACE COWBOY</text>
+<rect x="0" y="0" width="1200" height="360" rx="8" fill="url(#dots)" opacity=".28"/>
 </svg>

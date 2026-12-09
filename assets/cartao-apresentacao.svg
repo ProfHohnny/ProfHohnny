@@ -1,41 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
-<title id="t">Hohnny Barreto — Cowboy Bebop inspired profile card</title>
-<desc id="d">Cartão escuro de ficção científica com estética de anime noir, letreiros gráficos, cores azul petróleo, amarelo e vermelho.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Hohnny Barreto — Cowboy Bebop collage</title>
+<desc id="desc">Cartão pessoal inspirado em Cowboy Bebop, com recortes PNG de Spike Spiegel e da Swordfish II encontrados na internet, sem arte gerada por IA.</desc>
 <defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#070b12"/><stop offset=".52" stop-color="#10202a"/><stop offset="1" stop-color="#080e16"/></linearGradient>
- <linearGradient id="sun" x2="1"><stop stop-color="#f5c34d"/><stop offset="1" stop-color="#f07845"/></linearGradient>
- <pattern id="lines" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 7.5H8" stroke="#d6e0df" stroke-opacity=".055"/></pattern>
- <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#dce6e3" opacity=".22"/></pattern>
+ <linearGradient id="space" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#060a12"/><stop offset=".48" stop-color="#102332"/><stop offset="1" stop-color="#080c14"/></linearGradient>
+ <radialGradient id="planet"><stop stop-color="#e9a34d"/><stop offset=".66" stop-color="#b84d3c"/><stop offset="1" stop-color="#632d38"/></radialGradient>
+ <linearGradient id="redline"><stop stop-color="#f3c84b"/><stop offset=".5" stop-color="#e14e43"/><stop offset="1" stop-color="#18c4bd"/></linearGradient>
+ <pattern id="scan" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 4.5H5" stroke="#d7e5e5" stroke-opacity=".06"/></pattern>
+ <clipPath id="card"><rect width="1200" height="360" rx="8"/></clipPath>
 </defs>
-<rect width="1200" height="360" rx="8" fill="url(#bg)"/>
-<rect width="1200" height="360" rx="8" fill="url(#lines)"/>
-<path d="M0 0H1200V13H0Z" fill="#f2bf45"/>
-<path d="M0 13H315V18H0Z" fill="#e44e43"/>
-<path d="M0 290L270 250 420 276 610 226 760 263 930 216 1200 255V360H0Z" fill="#05090f"/>
-<g fill="#172c37"><path d="M30 260h50v100H30zm62-43h35v143H92zm55 64h76v79h-76zm760-42h50v121h-50zm65-35h33v156h-33zm51 54h92v102h-92z"/></g>
-<g fill="#e9bd4b" opacity=".8"><rect x="103" y="235" width="5" height="9"/><rect x="166" y="296" width="6" height="9"/><rect x="928" y="239" width="5" height="10"/><rect x="1003" y="218" width="5" height="10"/><rect x="1090" y="263" width="6" height="9"/></g>
-<rect x="44" y="43" width="7" height="255" fill="#e44e43"/>
-<text x="76" y="70" fill="#1cc8bd" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="5">BEBOP // PERSONAL DATA FILE</text>
-<text x="72" y="155" fill="#f4f0df" font-family="Arial,sans-serif" font-size="76" font-weight="900" letter-spacing="-3">HOHNNY</text>
-<text x="72" y="226" fill="#f4f0df" font-family="Arial,sans-serif" font-size="76" font-weight="900" letter-spacing="-3">BARRETO</text>
-<path d="M76 247H570" stroke="url(#sun)" stroke-width="6"/>
-<text x="77" y="283" fill="#f4c34e" font-family="Arial,sans-serif" font-size="23" font-weight="700" letter-spacing="2">PROFESSOR DE HISTÓRIA</text>
-<text x="77" y="318" fill="#c4d2d0" font-family="Arial,sans-serif" font-size="20">Educação  /  Projetos digitais  /  História pública</text>
-<g transform="translate(790 65)">
- <path d="M20 100L140 54 275 76 213 100 115 119 40 125Z" fill="#e8bd4d"/>
- <path d="M112 91L165 23 214 65 193 100Z" fill="#16bdb4"/>
- <path d="M62 112L30 164 111 132 137 108Z" fill="#e34f43"/>
- <path d="M147 94L245 79" stroke="#081018" stroke-width="8"/>
- <path d="M15 99L-40 85 0 117Z" fill="#e4e8dd"/>
- <path d="M260 74l42-9-30 19z" fill="#f5f0df"/>
- <circle cx="159" cy="96" r="7" fill="#081018"/>
+<g clip-path="url(#card)">
+ <rect width="1200" height="360" fill="url(#space)"/>
+ <circle cx="1010" cy="155" r="170" fill="url(#planet)" opacity=".88"/>
+ <path d="M780 0L1200 0 1200 360 1035 360Z" fill="#09121c" opacity=".38"/>
+ <path d="M0 296L320 266 520 290 760 245 980 280 1200 240V360H0Z" fill="#05080e"/>
+ <path d="M0 0H1200V7H0Z" fill="url(#redline)"/>
+ <g fill="#e9e3d2" opacity=".75">
+  <circle cx="710" cy="39" r="1.4"/><circle cx="764" cy="86" r="1.2"/><circle cx="920" cy="35" r="1.1"/><circle cx="1120" cy="45" r="1.6"/><circle cx="680" cy="170" r="1.2"/><circle cx="1150" cy="220" r="1.2"/><circle cx="830" cy="275" r="1.4"/>
+ </g>
+ <g opacity=".24" stroke="#9db5bd" stroke-width="1"><path d="M650 24h78M680 30h32M1080 300h72M1094 306h48"/></g>
+ <!-- Original Cowboy Bebop title logo, sourced PNG -->
+ <image x="48" y="24" width="270" height="70" preserveAspectRatio="xMinYMid meet" href="https://www.pngkey.com/png/detail/196-1961820_cowboy-bebop.png"/>
+ <text x="54" y="143" fill="#f4f0df" font-family="Arial,sans-serif" font-size="63" font-weight="900" letter-spacing="-2">HOHNNY</text>
+ <text x="54" y="205" fill="#f4f0df" font-family="Arial,sans-serif" font-size="63" font-weight="900" letter-spacing="-2">BARRETO</text>
+ <path d="M57 225H450" stroke="url(#redline)" stroke-width="5"/>
+ <text x="58" y="264" fill="#f2c44e" font-family="Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="1.5">PROFESSOR DE HISTÓRIA</text>
+ <text x="58" y="296" fill="#d5e0df" font-family="Arial,sans-serif" font-size="17">Educação · História pública · Projetos digitais</text>
+ <text x="58" y="332" fill="#18c4bd" font-family="monospace" font-size="13" letter-spacing="3">SEE YOU, SPACE COWBOY</text>
+ <!-- Swordfish II cutout PNG -->
+ <image x="370" y="180" width="390" height="170" preserveAspectRatio="xMidYMid meet" href="https://image.pngaaa.com/419/171419-middle.png"/>
+ <!-- Spike full-body transparent render -->
+ <image x="755" y="-8" width="230" height="382" preserveAspectRatio="xMidYMid meet" href="https://toppng.com/uploads/preview/render-spike-spiegel-by-vanessabr21-d6hjph0-copy-cowboy-bebop-spike-spiegel-cosplay-cos-115628731696hj2gg6y41.png"/>
+ <!-- Spike aiming at viewer transparent cutout -->
+ <image x="845" y="83" width="390" height="250" preserveAspectRatio="xMidYMid meet" href="https://toppng.b-cdn.net/uploads/preview/cowboy-bebop-spike-transparent-11549706632gmlkvbyouf.png"/>
+ <path d="M0 348H1200" stroke="#e14e43" stroke-width="2" opacity=".8"/>
+ <rect width="1200" height="360" fill="url(#scan)"/>
 </g>
-<g transform="translate(1050 62)">
- <circle cx="0" cy="0" r="63" fill="none" stroke="#1cc8bd" stroke-width="2" opacity=".65"/>
- <path d="M-78 0H78M0-78V78" stroke="#1cc8bd" stroke-width="1" opacity=".35"/>
- <text x="0" y="-4" fill="#f4c34e" font-family="Arial,sans-serif" font-size="17" font-weight="bold" text-anchor="middle">BEBOP</text>
- <text x="0" y="19" fill="#f4f0df" font-family="monospace" font-size="12" text-anchor="middle">CREW</text>
-</g>
-<text x="1136" y="327" fill="#e34f43" font-family="monospace" font-size="14" text-anchor="end" letter-spacing="3">SEE YOU, SPACE COWBOY</text>
-<rect x="0" y="0" width="1200" height="360" rx="8" fill="url(#dots)" opacity=".28"/>
 </svg>

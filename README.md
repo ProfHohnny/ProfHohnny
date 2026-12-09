@@ -27,3 +27,5 @@ Sou professor de História e desenvolvo projetos digitais que aproximam conhecim
 História e ensino · Museus e patrimônio · Desenvolvimento web · Jogos e experiências interativas · Inteligência artificial aplicada à educação.
 
 <p align="center"><sub>“See you, space cowboy.”</sub></p>
+
+<sub>Arte em colagem com recortes PNG encontrados na web: <a href="https://toppng.com/free-image/render-spike-spiegel-by-vanessabr21-d6hjph0-copy-cowboy-bebop-spike-spiegel-cosplay-cos-PNG-free-PNG-Images_166322">Spike (render)</a>, <a href="https://toppng.com/free-image/cowboy-bebop-spike-transparent-PNG-free-PNG-Images_80795">Spike (pose com arma)</a>, <a href="https://www.pngaaa.com/detail/171419">Swordfish II</a> e <a href="https://www.pngkey.com/detail/u2w7w7w7o0o0o0t4_cowboy-bebop/">logo Cowboy Bebop</a>. Personagens e marcas pertencem aos respectivos titulares; fontes indicam uso pessoal.</sub>

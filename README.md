@@ -1,8 +1,9 @@
 <p align="center">
-  <img src="https://media1.tenor.com/m/F4sZlonz5eMAAAAd/spike-spiegel-cowboy-bebop.gif" width="104" alt="Spike Spiegel em uma pequena animação fumando, de Cowboy Bebop">
+  <img src="https://giffiles.alphacoders.com/116/11659.gif" width="200" alt="Spike Spiegel apontando uma arma, GIF de Cowboy Bebop">
 </p>
+
 <p align="center">
-  <img src="assets/cartao-apresentacao.svg" width="100%" alt="Cartão de apresentação de Hohnny Barreto em estética noir espacial inspirada em Cowboy Bebop">
+  <img src="assets/cartao-apresentacao.svg" width="100%" alt="Cartão de apresentação de Hohnny Barreto com estética anime noir inspirada em Cowboy Bebop">
 </p>
 
 ---

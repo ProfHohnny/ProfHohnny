@@ -27,11 +27,11 @@
  <text x="58" y="296" fill="#d5e0df" font-family="Arial,sans-serif" font-size="17">Educação · História pública · Projetos digitais</text>
  <text x="58" y="332" fill="#18c4bd" font-family="monospace" font-size="13" letter-spacing="3">SEE YOU, SPACE COWBOY</text>
  <!-- Swordfish II cutout PNG -->
- <image x="370" y="180" width="390" height="170" preserveAspectRatio="xMidYMid meet" href="https://image.pngaaa.com/419/171419-middle.png"/>
+ <image x="370" y="140" width="390" height="170" preserveAspectRatio="xMidYMid meet" href="https://image.pngaaa.com/419/171419-middle.png"/>
  <!-- Spike full-body transparent render -->
- <image x="755" y="-8" width="230" height="382" preserveAspectRatio="xMidYMid meet" href="https://toppng.com/uploads/preview/render-spike-spiegel-by-vanessabr21-d6hjph0-copy-cowboy-bebop-spike-spiegel-cosplay-cos-115628731696hj2gg6y41.png"/>
+ <image x="755" y="4" width="230" height="382" preserveAspectRatio="xMidYMid meet" href="https://toppng.com/uploads/preview/render-spike-spiegel-by-vanessabr21-d6hjph0-copy-cowboy-bebop-spike-spiegel-cosplay-cos-115628731696hj2gg6y41.png"/>
  <!-- Spike aiming at viewer transparent cutout -->
- <image x="845" y="83" width="390" height="250" preserveAspectRatio="xMidYMid meet" href="https://toppng.b-cdn.net/uploads/preview/cowboy-bebop-spike-transparent-11549706632gmlkvbyouf.png"/>
+ <image x="845" y="103" width="390" height="250" preserveAspectRatio="xMidYMid meet" href="https://toppng.b-cdn.net/uploads/preview/cowboy-bebop-spike-transparent-11549706632gmlkvbyouf.png"/>
  <path d="M0 348H1200" stroke="#e14e43" stroke-width="2" opacity=".8"/>
  <rect width="1200" height="360" fill="url(#scan)"/>
 </g>

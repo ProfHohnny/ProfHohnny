@@ -1,9 +1,9 @@
-# Hohnny Barreto
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ProfHohnny/portifolio/main/assets/spike-idle.gif" alt="Spike Spiegel em pixel art animada, de Cowboy Bebop" width="360">
+  <img src="https://media1.tenor.com/m/nVLQ4LvXG8kAAAAd/cowboy-bebop-cowboy-bebop-spike.gif" width="148" alt="Spike Spiegel fumando, em close, de Cowboy Bebop">
 </p>
-<p align="center"><strong>Professor de História · Desenvolvedor de experiências digitais</strong><br>Educação, história pública e tecnologia.</p>
+<p align="center">
+  <img src="assets/cartao-apresentacao.svg" width="100%" alt="Cartão de apresentação de Hohnny Barreto, com estética de papel envelhecido e detalhes em vinho">
+</p>
 
 ---
 

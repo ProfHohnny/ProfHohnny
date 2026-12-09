@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/cartao-apresentacao.svg" width="100%" alt="Cartão de apresentação de Hohnny Barreto com estética anime noir inspirada em Cowboy Bebop">
+  <img src="assets/cartao-apresentacao-cowboy-bebop.png" width="100%" alt="Cartão de apresentação de Hohnny Barreto com estética anime noir inspirada em Cowboy Bebop">
 </p>
 
 ---

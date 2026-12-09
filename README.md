@@ -1,7 +1,7 @@
 # Hohnny Barreto
 
 <p align="center">
-  <img src="assets/bebop-space-cowboy.svg" alt="Pixel art tribute to Cowboy Bebop" width="760">
+  <img src="https://raw.githubusercontent.com/ProfHohnny/portifolio/main/assets/spike-idle.gif" alt="Spike Spiegel em pixel art animada, de Cowboy Bebop" width="360">
 </p>
 <p align="center"><strong>Professor de História · Desenvolvedor de experiências digitais</strong><br>Educação, história pública e tecnologia.</p>
 
@@ -25,4 +25,4 @@ Sou professor de História e desenvolvo projetos digitais que aproximam conhecim
 
 História e ensino · Museus e patrimônio · Desenvolvimento web · Jogos e experiências interativas · Inteligência artificial aplicada à educação.
 
-<p align="center"><sub>“See you, space cowboy.” — uma homenagem discreta a Cowboy Bebop.</sub></p>
+<p align="center"><sub>“See you, space cowboy.” — uma homenagem a <em>Cowboy Bebop</em>.</sub></p>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300">
+<defs><pattern id="grain" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="5" r=".7" fill="#8e7656" opacity=".18"/><circle cx="17" cy="15" r=".6" fill="#8e7656" opacity=".13"/><path d="M0 23L24 22" stroke="#8e7656" stroke-width=".35" opacity=".12"/></pattern></defs>
+<rect width="1100" height="300" rx="8" fill="#f6f1e2"/><rect x="8" y="8" width="1084" height="284" rx="5" fill="none" stroke="#6e2637" stroke-width="2"/><rect width="1100" height="300" rx="8" fill="url(#grain)"/>
+<path d="M54 46h78M54 54h48" stroke="#9a773e" stroke-width="2"/>
+<text x="55" y="112" fill="#6e2637" font-family="Georgia,serif" font-size="52">Hohnny Barreto</text>
+<text x="58" y="157" fill="#493b30" font-family="Georgia,serif" font-size="25" font-style="italic">Professor de História · Desenvolvedor de projetos digitais</text>
+<path d="M58 184h980" stroke="#b9a98d" stroke-width="1"/>
+<text x="58" y="222" fill="#382f28" font-family="Georgia,serif" font-size="22">Educação, história pública e tecnologia.</text>
+<text x="58" y="258" fill="#6e2637" font-family="Georgia,serif" font-size="16" font-style="italic">Per crucem ad rosam</text>
+<g transform="translate(1015 60)" fill="none" stroke="#9a773e" stroke-width="2"><path d="M0 0v84M-28 28h56"/><circle cx="0" cy="28" r="14"/><circle cx="0" cy="28" r="4"/></g>
+</svg>

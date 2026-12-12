@@ -105,4 +105,6 @@ Fora do código, gosto de Percy Jackson, Ariana Grande, The Weeknd, Belchior, tr
   Me chama no <a href="https://www.instagram.com/ynnhoh/">Instagram</a> ou passa no meu <a href="https://profhohnny.github.io/portifolio/">portfólio</a>.
 </p>
 
+<p align="center"><strong><em>See you, space cowboy...</em></strong></p>
+
 <sub>Arte em colagem com recortes PNG encontrados na web: <a href="https://toppng.com/free-image/render-spike-spiegel-by-vanessabr21-d6hjph0-copy-cowboy-bebop-spike-spiegel-cosplay-cos-PNG-free-PNG-Images_166322">Spike (render)</a>, <a href="https://toppng.com/free-image/cowboy-bebop-spike-transparent-PNG-free-PNG-Images_80795">Spike (pose com arma)</a>, <a href="https://www.pngaaa.com/detail/171419">Swordfish II</a> e <a href="https://www.pngkey.com/detail/u2w7w7w7o0o0o0t4_cowboy-bebop/">logo Cowboy Bebop</a>. Personagens e marcas pertencem aos respectivos titulares; fontes indicam uso pessoal.</sub>
